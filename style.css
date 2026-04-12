@@ -1,0 +1,46 @@
+.navbar {
+    height: 5vh;
+    /* border: 1px solid black; */
+
+
+}
+
+
+.counter {
+    border: 1px solid black;
+    height: 20vh;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.elements {
+    /* border: 1px solid black; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.click {
+    height: 5vh;
+    width: 20vw;
+    background-color: bisque;
+    border-radius: 10px;
+
+    transition: transform 0.3s ease 0s;
+}
+
+.click:hover {
+    transform: scale(1.1);
+}
+
+.dec:active {
+    background-color: lightcoral;
+}
+
+.inc:active {
+    background-color: lightgreen;
+}
+
